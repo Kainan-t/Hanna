@@ -52,3 +52,46 @@
   .hero__visual { order: -1; }
   .hero__visual img { aspect-ratio: 4 / 3; }
 }
+
+/* ---------- Sobre ---------- */
+.sobre { position: relative; overflow: hidden; }
+.sobre__inner {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: var(--sp-16);
+  align-items: center;
+}
+.sobre__photo { margin: 0; }
+.sobre__photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  background: var(--color-teal-50);
+}
+.sobre__copy p { font-size: var(--fs-md); color: var(--color-ink); max-width: 50ch; }
+.badge {
+  display: inline-block;
+  margin-top: var(--sp-4);
+  padding: var(--sp-2) var(--sp-4);
+  border: 1px solid var(--color-teal-600);
+  border-radius: 999px;
+  font-size: var(--fs-xs);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-teal-900);
+  background: var(--color-paper);
+}
+.sobre__deco {
+  position: absolute;
+  width: 100px;
+  bottom: -20px;
+  right: -20px;
+  color: var(--color-teal-600);
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .sobre__inner { grid-template-columns: 1fr; gap: var(--sp-8); }
+}
