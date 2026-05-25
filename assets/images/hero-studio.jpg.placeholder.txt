@@ -1,0 +1,3 @@
+Substituir este arquivo por uma JPG real chamada `hero-studio.jpg`.
+Sugestão: foto do estúdio com o logo na parede (a do feed do Instagram).
+Largura mínima: 1600px. Formato: JPG ou WebP.
