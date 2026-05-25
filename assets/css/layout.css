@@ -1,22 +1,39 @@
-/* ---------- Site header ---------- */
+/* ---------- Site header (sticky, full-width background) ---------- */
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(253, 251, 247, 0.88);
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--color-line);
+  width: 100%;
+}
+.site-header__inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-top: var(--sp-6);
-  padding-bottom: var(--sp-6);
-  position: relative;
-  z-index: 10;
+  padding-top: var(--sp-3);
+  padding-bottom: var(--sp-3);
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: var(--content-pad);
+  padding-right: var(--content-pad);
 }
-.brand img { width: 140px; height: auto; }
+.brand img { width: 180px; height: auto; display: block; }
 .nav { display: flex; gap: var(--sp-6); align-items: center; }
-.nav a { font-size: var(--fs-sm); color: var(--color-ink); }
-.nav a.cta { padding: var(--sp-2) var(--sp-4); }
+.nav a { font-size: var(--fs-sm); color: var(--color-ink); font-weight: 400; }
+.nav a:hover { color: var(--color-teal-600); }
+.nav a.cta { padding: var(--sp-2) 1.25rem; }
+
+/* Offset anchor scroll for sticky header */
+html { scroll-padding-top: 80px; }
 
 @media (max-width: 640px) {
   .nav a:not(.cta) { display: none; }
-  .site-header { padding-top: var(--sp-4); padding-bottom: var(--sp-4); }
-  .brand img { width: 110px; }
+  .site-header__inner { padding-top: var(--sp-2); padding-bottom: var(--sp-2); }
+  .brand img { width: 150px; }
+  html { scroll-padding-top: 64px; }
 }
 
 /* ---------- Hero ---------- */
@@ -185,7 +202,7 @@
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-md);
   background: var(--color-teal-50);
 }
 
@@ -207,7 +224,7 @@
 }
 .como-chegar__map iframe {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 8 / 3;
   border: 0;
   border-radius: var(--radius-md);
   background: var(--color-teal-50);
@@ -296,7 +313,7 @@
 @media (max-width: 480px) {
   .hero__copy h1 { font-size: 2rem; }
   .hero__sub { font-size: var(--fs-base); }
-  .section { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+  .section { padding-top: 2rem; padding-bottom: 2rem; }
   .whatsapp-float { width: 52px; height: 52px; }
 }
 
