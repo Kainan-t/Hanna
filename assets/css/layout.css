@@ -190,3 +190,29 @@
 }
 
 @media (max-width: 640px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+
+/* ---------- Como chegar ---------- */
+.como-chegar__inner {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: var(--sp-12);
+  align-items: center;
+}
+.address {
+  font-style: normal;
+  font-size: var(--fs-md);
+  color: var(--color-ink);
+  line-height: 1.7;
+  margin: var(--sp-4) 0 var(--sp-6);
+}
+.como-chegar__map iframe {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-teal-50);
+}
+
+@media (max-width: 900px) {
+  .como-chegar__inner { grid-template-columns: 1fr; gap: var(--sp-8); }
+}
