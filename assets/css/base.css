@@ -59,26 +59,37 @@ a:hover { color: var(--color-teal-600); }
 .cta {
   display: inline-flex;
   align-items: center;
-  gap: var(--sp-2);
+  gap: var(--sp-3);
   padding: var(--sp-3) var(--sp-6);
-  background: var(--color-teal-900);
-  color: var(--color-paper);
+  background: transparent;
+  color: var(--color-teal-900);
   font-family: var(--font-sans);
   font-size: var(--fs-sm);
   font-weight: 500;
-  letter-spacing: 0.04em;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--color-teal-900);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  border: 1.5px solid var(--color-teal-600);
   cursor: pointer;
-  transition: background .2s var(--ease), transform .2s var(--ease);
+  transition: background .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease), transform .2s var(--ease);
 }
-.cta:hover { background: var(--color-teal-600); color: var(--color-paper); transform: translateY(-1px); }
+.cta:hover {
+  background: var(--color-teal-900);
+  color: var(--color-paper);
+  border-color: var(--color-teal-900);
+  transform: translateY(-1px);
+}
 
+/* Ghost is now the default — kept as alias so existing markup still works */
 .cta--ghost {
   background: transparent;
   color: var(--color-teal-900);
 }
-.cta--ghost:hover { background: var(--color-teal-900); color: var(--color-paper); }
+.cta--ghost:hover {
+  background: var(--color-teal-900);
+  color: var(--color-paper);
+  border-color: var(--color-teal-900);
+}
 
 /* Fade-in (toggled by IntersectionObserver in Task 14) */
 .fade-in { opacity: 0; transform: translateY(16px); transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease); }
