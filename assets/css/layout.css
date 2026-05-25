@@ -125,3 +125,30 @@
 @media (min-width: 641px) and (max-width: 900px) {
   .cards-grid { grid-template-columns: 1fr 1fr; }
 }
+
+/* ---------- Para quem é ---------- */
+.indications {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-6) var(--sp-12);
+}
+.ind-item {
+  display: flex;
+  gap: var(--sp-4);
+  align-items: flex-start;
+}
+.ind-icon {
+  color: var(--color-teal-600);
+  font-size: var(--fs-lg);
+  line-height: 1;
+  margin-top: 2px;
+}
+.ind-item strong { display: block; font-family: var(--font-serif); font-size: var(--fs-md); font-weight: 500; color: var(--color-teal-900); margin-bottom: var(--sp-1); }
+.ind-item p { color: var(--color-muted); margin: 0; font-size: var(--fs-sm); }
+
+@media (max-width: 640px) {
+  .indications { grid-template-columns: 1fr; gap: var(--sp-6); }
+}
