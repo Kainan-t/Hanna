@@ -291,3 +291,20 @@
 }
 
 @media (prefers-reduced-motion: reduce) { .whatsapp-float { animation: none; } }
+
+/* ---------- Final responsive polish ---------- */
+@media (max-width: 480px) {
+  .hero__copy h1 { font-size: 2rem; }
+  .hero__sub { font-size: var(--fs-base); }
+  .section { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+  .whatsapp-float { width: 52px; height: 52px; }
+}
+
+@media (min-width: 1280px) {
+  .container { padding-left: var(--sp-8); padding-right: var(--sp-8); }
+}
+
+/* Tighten section header spacing on mobile */
+@media (max-width: 640px) {
+  .section-header { margin-bottom: var(--sp-8); }
+}
